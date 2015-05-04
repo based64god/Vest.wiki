@@ -1,4 +1,5 @@
 class Database:
+
 	def __init__(self, path, max_age):
 
 		'''
